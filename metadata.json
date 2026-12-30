@@ -1,0 +1,7 @@
+{
+  "name": "مساعد الطالب الفيزيائي",
+  "description": "منصة تعليمية تفاعلية لتبسيط منهج الفيزياء للصف الأول الثانوي في اليمن مع أدوات حل المسائل.",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
