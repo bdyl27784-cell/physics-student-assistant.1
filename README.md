@@ -1,20 +1,14 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# مساعد الطالب الفيزيائي (نسخة مسطحة بدون مجلدات)
 
-# Run and deploy your AI Studio app
+منصة ويب تعليمية عربية متكاملة (**RTL**) لمادة **الفيزياء للصف الأول الثانوي — المنهج اليمني (1447هـ - 2026م)**.
 
-This contains everything you need to run your app locally.
+تم تجهيز هذه النسخة **بدون أي مجلدات فرعية** لتتمكن من رفع جميع الملفات مباشرة من الهاتف إلى مستودع GitHub.
 
-View your app in AI Studio: https://ai.studio/apps/457afa86-dec3-4f36-9881-2670a05533eb
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## خطوات النشر على GitHub و Netlify
+1. فك ضغط الملف المضغوط.
+2. افتح مستودعك في GitHub ثم اختر **Add file → Upload files**.
+3. حدد **جميع الملفات** (35 ملفاً بدون مجلدات) وارفعها مباشرة إلى المستودع ثم اضغط **Commit changes**.
+4. افتح **Netlify** واربطه بنفس المستودع بإعدادات البناء التالية:
+   - **Build command:** `npm run build`
+   - **Publish directory:** `dist`
+5. اضغط **Deploy site** وسيعمل الموقع مباشرة.
